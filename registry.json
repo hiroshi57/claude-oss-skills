@@ -1,6 +1,7 @@
 {
-  "updated_at": "2026-11-16",
+  "updated_at": "2026-11-26",
   "note": "stars_listed は meikan.moveai.jp の掲載値（独自集計）。実GitHubスターとは桁が異なる場合がある。",
+  "policy": "2026-11-26以降：デジタルアイデンティティのサービス（広告運用・SEO・LLMO・SNS運用・アフィリエイト・CRO・LP制作・動画制作・Forté.AI）とシナジーがあるOSSだけをスキル化する。",
   "tools": [
     {"slug": "rea", "repo": "morluto/rea", "stars_listed": "46.2万", "skill_name": "oss-dev-rea-analyze", "generated_at": "2026-11-16"},
     {"slug": "openclaw", "repo": "openclaw/openclaw", "stars_listed": "39.5万", "skill_name": "oss-agent-openclaw-run", "generated_at": "2026-11-16"},
@@ -11,6 +12,14 @@
     {"slug": "n8n", "repo": "n8n-io/n8n", "stars_listed": "21.1万", "skill_name": "oss-automation-n8n-use", "generated_at": "2026-11-16"},
     {"slug": "yt-dlp", "repo": "yt-dlp/yt-dlp", "stars_listed": "20.8万", "skill_name": "oss-media-ytdlp-download", "generated_at": "2026-11-16"},
     {"slug": "firecrawl", "repo": "firecrawl/firecrawl", "stars_listed": "20.2万", "skill_name": "oss-web-firecrawl-scrape", "generated_at": "2026-11-16"},
-    {"slug": "ollama", "repo": "ollama/ollama", "stars_listed": "18.7万", "skill_name": "oss-llm-ollama-run", "generated_at": "2026-11-16"}
+    {"slug": "ollama", "repo": "ollama/ollama", "stars_listed": "18.7万", "skill_name": "oss-llm-ollama-run", "generated_at": "2026-11-16"},
+    {"slug": "comfyui", "repo": "Comfy-Org/ComfyUI", "stars_listed": "14.9万", "skill_name": "di-design-comfyui-guide", "di_service": "バナー制作・LP素材・SNS", "generated_at": "2026-11-26"},
+    {"slug": "money-printer-turbo", "repo": "harry0703/MoneyPrinterTurbo", "stars_listed": "14.6万", "skill_name": "di-design-moneyprinterturbo-guide", "di_service": "SNS運用・動画広告", "generated_at": "2026-11-26"},
+    {"slug": "browser-use", "repo": "browser-use/browser-use", "stars_listed": "12.2万", "skill_name": "di-ad-browseruse-guide", "di_service": "広告運用・LP制作/CRO・SEO/LLMO", "generated_at": "2026-11-26"},
+    {"slug": "agent-reach", "repo": "Panniantong/Agent-Reach", "stars_listed": "11.5万", "skill_name": "di-sns-agentreach-guide", "di_service": "SNS運用・LLMO・広告クリエイティブ", "generated_at": "2026-11-26"},
+    {"slug": "open-design", "repo": "nexu-io/open-design", "stars_listed": "10.9万", "skill_name": "di-design-opendesign-guide", "di_service": "LP制作・バナー制作・提案", "generated_at": "2026-11-26"},
+    {"slug": "scrapling", "repo": "D4Vinci/Scrapling", "stars_listed": "10.6万", "skill_name": "di-seo-scrapling-guide", "di_service": "SEO・広告運用・LLMO", "generated_at": "2026-11-26"},
+    {"slug": "remotion", "repo": "remotion-dev/remotion", "stars_listed": "7.6万", "skill_name": "di-design-remotion-guide", "di_service": "動画広告・SNS運用", "generated_at": "2026-11-26"},
+    {"slug": "last30days", "repo": "mvanhorn/last30days-skill", "stars_listed": "7.5万", "skill_name": "di-sns-last30days-guide", "di_service": "SNS運用・LLMO・広告運用", "generated_at": "2026-11-26"}
   ]
 }
