@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-23",
   "note": "stars_listed は meikan.moveai.jp の掲載値（独自集計）。実GitHubスターとは桁が異なる場合がある。",
   "policy": "2026-11-26以降：デジタルアイデンティティのサービス（広告運用・SEO・LLMO・SNS運用・アフィリエイト・CRO・LP制作・動画制作・Forté.AI）とシナジーがあるOSSだけをスキル化する。",
   "tools": [
@@ -20,6 +20,12 @@
     {"slug": "open-design", "repo": "nexu-io/open-design", "stars_listed": "10.9万", "skill_name": "di-design-opendesign-guide", "di_service": "LP制作・バナー制作・提案", "generated_at": "2026-11-26"},
     {"slug": "scrapling", "repo": "D4Vinci/Scrapling", "stars_listed": "10.6万", "skill_name": "di-seo-scrapling-guide", "di_service": "SEO・広告運用・LLMO", "generated_at": "2026-11-26"},
     {"slug": "remotion", "repo": "remotion-dev/remotion", "stars_listed": "7.6万", "skill_name": "di-design-remotion-guide", "di_service": "動画広告・SNS運用", "generated_at": "2026-11-26"},
-    {"slug": "last30days", "repo": "mvanhorn/last30days-skill", "stars_listed": "7.5万", "skill_name": "di-sns-last30days-guide", "di_service": "SNS運用・LLMO・広告運用", "generated_at": "2026-11-26"}
+    {"slug": "last30days", "repo": "mvanhorn/last30days-skill", "stars_listed": "7.5万", "skill_name": "di-sns-last30days-guide", "di_service": "SNS運用・LLMO・広告運用", "generated_at": "2026-11-26"},
+    {"slug": "hyperframes", "repo": "heygen-com/hyperframes", "stars_listed": "11.2万", "skill_name": "di-design-hyperframes-guide", "di_service": "動画広告・SNS運用・バナー制作", "generated_at": "2026-12-23"},
+    {"slug": "opencut", "repo": "OpenCut-app/OpenCut", "stars_listed": "10.1万", "skill_name": "di-design-opencut-guide", "di_service": "動画制作・SNS運用", "generated_at": "2026-12-23"},
+    {"slug": "diagram-design", "repo": "cathrynlavery/diagram-design", "stars_listed": "8.4万", "skill_name": "di-design-diagramdesign-guide", "di_service": "提案・LP制作・SNS運用", "generated_at": "2026-12-23"},
+    {"slug": "voicebox", "repo": "jamiepine/voicebox", "stars_listed": "6.3万", "skill_name": "di-design-voicebox-guide", "di_service": "動画制作・SNS運用", "generated_at": "2026-12-23"},
+    {"slug": "vibevoice", "repo": "microsoft/VibeVoice", "stars_listed": "5.8万", "skill_name": "di-sns-vibevoice-guide", "di_service": "SNS運用・動画制作", "generated_at": "2026-12-23"},
+    {"slug": "fooocus", "repo": "lllyasviel/Fooocus", "stars_listed": "5.4万", "skill_name": "di-design-fooocus-guide", "di_service": "バナー制作・SNS運用", "generated_at": "2026-12-23"}
   ]
 }
